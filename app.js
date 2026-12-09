@@ -91,6 +91,7 @@
 
     addRow('Lançamentos','lancamentos');
     addBlock(D.sections[0]); // Reserva do Parque
+    addBlock(D.sections[4]); // Terra Vermelha (teste)
     addRow('Lançamentos','tenda');
     addBlock(D.sections[1]); // Tenda 3D
     addRow('Parceria','tcm');

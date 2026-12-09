@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://investecanedo.com.br/sitemap.xml
