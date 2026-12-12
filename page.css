@@ -1,0 +1,48 @@
+/* Investe Canedo — páginas dedicadas (mesma identidade da vitrine) */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#c9a84c; --gold-2:#e8cf8a; --ink:#0e0e10; --ink-2:#17171a; --ink-3:#222227;
+  --txt:#f4f1ea; --muted:#a9a49a; --green:#25d366;
+  --serif:'Playfair Display',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--txt);background:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.6}
+img{display:block;max-width:100%}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  padding:10px 16px;background:rgba(14,14,16,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.25)}
+.topbar img.brand{height:34px;width:auto}
+.top-cta{font-size:13px;font-weight:700;color:#141414;background:var(--gold);padding:8px 16px;border-radius:999px;text-decoration:none}
+.crumbs{font-size:13px;color:var(--muted);margin:22px 0 6px}
+.crumbs a{color:var(--muted)}
+h1{font-family:var(--serif);font-size:clamp(26px,6.4vw,38px);line-height:1.15;margin:4px 0 8px}
+.sub{color:var(--muted);font-size:16px;margin-bottom:18px}
+h2{font-family:var(--serif);font-size:clamp(20px,5vw,25px);margin:34px 0 12px;color:var(--gold-2)}
+p{margin:0 0 14px}
+.hero{margin:22px 0 10px;border-radius:16px;overflow:hidden;border:1px solid rgba(201,168,76,.22)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--ink-2);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:18px;color:var(--gold-2)}
+.stat span{font-size:13px;color:var(--muted)}
+ul.facts{list-style:none;margin:0 0 14px}
+ul.facts li{padding:10px 14px;background:var(--ink-2);border:1px solid rgba(255,255,255,.07);border-radius:10px;margin-bottom:8px}
+.note{font-size:13px;color:var(--muted);border-left:3px solid var(--gold);padding:10px 14px;background:var(--ink-2);border-radius:0 10px 10px 0;margin:18px 0}
+.cta{display:inline-block;background:var(--green);color:#06130a;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;margin:6px 0}
+.cta2{display:inline-block;background:transparent;border:1px solid var(--gold);color:var(--gold-2);font-weight:600;text-decoration:none;padding:13px 20px;border-radius:999px;font-size:15px;margin:6px 10px 6px 0}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0}
+.tool{background:var(--ink-2);border:1px solid rgba(201,168,76,.22);border-radius:14px;padding:16px;text-decoration:none;color:var(--txt);display:block}
+.tool:hover{border-color:var(--gold)}
+.tool b{display:block;font-size:16px;color:var(--gold-2);margin-bottom:6px}
+.tool span{font-size:13.5px;color:var(--muted)}
+.mapwrap{border:1px solid rgba(201,168,76,.22);border-radius:14px;overflow:hidden;margin:14px 0}
+.mapwrap iframe{width:100%;height:460px;border:0;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0}
+.gallery figure{background:var(--ink-2);border:1px solid rgba(255,255,255,.07);border-radius:12px;overflow:hidden}
+.gallery figcaption{font-size:12px;color:var(--muted);padding:8px 10px}
+.seealso{margin-top:38px;padding:20px 18px;background:linear-gradient(160deg,var(--ink-2),#101014);border:1px solid rgba(201,168,76,.22);border-radius:18px}
+.seealso h2{margin-top:0}
+.seealso a{display:block;padding:11px 14px;border:1px solid rgba(255,255,255,.09);border-radius:10px;margin-bottom:8px;color:var(--gold-2);font-weight:600;text-decoration:none;background:var(--ink-3)}
+.seealso a small{display:block;color:var(--muted);font-weight:500}
+footer{border-top:1px solid rgba(201,168,76,.18);margin-top:44px;padding:26px 0 90px;color:var(--muted);font-size:13px;text-align:center}
+footer a{color:var(--gold-2);font-weight:600;text-decoration:none}
+@media(max-width:520px){.cta,.cta2{display:block;text-align:center;margin:8px 0}}

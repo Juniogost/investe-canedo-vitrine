@@ -140,3 +140,8 @@ body[data-layout="revista"] .f-note a{color:#8a6d1f}
 .pricelist li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:13px}
 .pl-name{color:#ddd8ce;line-height:1.35}
 .pl-price{color:var(--gold-2);font-weight:700;white-space:nowrap}
+
+/* ===== link interno para páginas dedicadas ===== */
+.block-page{display:inline-block;color:var(--gold-2);font-weight:600;font-size:14px;border-bottom:1px solid var(--gold);padding-bottom:1px}
+.block-page:hover{color:var(--gold)}
+body[data-layout="revista"] .block-page{color:#8a6d1f;border-bottom-color:#1c1a16}

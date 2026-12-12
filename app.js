@@ -83,7 +83,8 @@
     function addBlock(s){
       var sec = document.createElement('section'); sec.className='block'; sec.dataset.cat='mapas';
       sec.innerHTML = '<p class="block-tag">'+s.tag+'</p><h2 class="block-title">'+s.title+'</h2>'+
-        '<p class="block-desc">'+s.desc+'</p>';
+        '<p class="block-desc">'+s.desc+'</p>'+
+        (s.page ? '<p><a class="block-page" href="'+s.page+'">'+(s.pageLabel||'Ver a página completa')+' &rarr;</a></p>' : '');
       var rail = document.createElement('div'); rail.className='rail';
       s.cards.forEach(function(c){ rail.appendChild(blockCard(c)); });
       sec.appendChild(rail); app.appendChild(sec);
